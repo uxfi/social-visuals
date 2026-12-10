@@ -1,0 +1,101 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;height:1000px;background:#0b0e0c;font-family:'Nunito','Quicksand',sans-serif;color:#e8efe9;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 400px at 50% 0%,rgba(168,255,60,.10),transparent 70%)}
+.abs{position:absolute}
+h1{position:absolute;left:30px;top:22px;font-size:34px;font-weight:900;letter-spacing:-.5px}
+h1 span{color:#b6ff3c}
+.sub{position:absolute;left:30px;top:66px;font-size:17px;color:#8fa093;font-weight:600}
+.node{position:absolute;border-radius:18px;background:#141a16;border:2px solid #2a352d;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800}
+.hugo{left:640px;top:24px;width:320px;height:70px;background:#b6ff3c;color:#0b0e0c;border:none;font-size:24px;flex-direction:column;line-height:1.1}
+.hugo small{font-size:14px;font-weight:700;opacity:.8;margin-top:4px}
+.mini{left:560px;top:150px;width:480px;height:96px;border-color:#b6ff3c;background:#18220f;flex-direction:column;font-size:24px;line-height:1.2}
+.mini small{font-size:16px;font-weight:600;color:#c9d8bd;margin-top:4px}
+.col{position:absolute;top:300px;height:462px;width:340px;border-radius:22px;background:#101512;border:2px solid #243028;padding:14px 14px}
+.col h2{font-size:21px;font-weight:900;color:#b6ff3c}
+.col .d{font-size:15px;color:#8fa093;font-weight:600;margin:2px 0 10px}
+.it{background:#18201b;border-radius:12px;padding:5px 12px;margin-bottom:6px;font-size:17px;font-weight:800;line-height:1.15}
+.it i{display:block;font-style:normal;font-weight:600;font-size:14px;color:#9db0a1}
+.it.big{padding:10px 14px;margin-bottom:0}
+.band{position:absolute;top:786px;height:194px;width:296px;border-radius:20px;background:#101512;border:2px solid #243028;padding:14px 16px;font-size:15px;line-height:1.3;color:#c3d0c6;font-weight:600}
+.band h3{font-size:19px;font-weight:900;color:#b6ff3c;margin-bottom:6px}
+.band li{margin:0 0 4px 16px}
+.band b{color:#fff}
+.lbl{position:absolute;font-size:14px;font-weight:800;color:#b6ff3c;background:#0b0e0c;padding:1px 8px;border-radius:8px}
+.rule{position:absolute;left:1060px;top:34px;width:510px;height:56px;border-radius:16px;border:2px solid #ff7a59;background:#2a1812;color:#ffb9a6;font-weight:800;font-size:16px;display:flex;align-items:center;padding:0 16px;line-height:1.2}
+.leg{position:absolute;left:30px;top:100px;font-size:16px;font-weight:700;color:#9db0a1;line-height:1.7}
+.leg b{display:inline-block;width:34px;height:0;border-top:3px solid #b6ff3c;vertical-align:middle;margin-right:8px}
+.leg b.dash{border-top:3px dashed #7fd0ff}
+.leg b.o{border-top:3px solid #ffd233}
+</style></head><body>
+<h1>Organisation des bots de <span>Hugo</span></h1>
+<div class="sub">Qui fait quoi, qui parle à qui</div>
+
+<div class="node hugo">Hugo<small>parle à Mini Boss ou à n'importe quel bot</small></div>
+<div class="rule">DMs, emails et paiements : toujours validés par Hugo, jamais par un bot.</div>
+
+<div class="leg"><span><b></b>Mini Boss relaie les règles</span><br><span><b class="dash"></b>Hugo parle en direct</span><br><span><b class="o"></b>demandes entre bots</span></div>
+
+<div class="node mini">Mini Boss · chef d'orchestre<small>Routine : fait le tour des bots, vérifie les preuves, conseille. Ne publie jamais.</small></div>
+
+<div class="col" style="left:30px"><h2>Community managers</h2><div class="d">Un CM par marque, avec ses propres règles</div>
+<div class="it">Chilka CM<i>X @Chilka_ + LinkedIn (Hugo perso)</i></div>
+<div class="it">JobYouGo CM<i>X + réseaux JobYouGo</i></div>
+<div class="it">Creads cm<i>Creads (X, Instagram)</i></div>
+<div class="it">flemmeOS CM<i>flemmeOS (X, Instagram)</i></div>
+<div class="it">Jarvos CM<i>Jarvos</i></div>
+<div class="it">Domobot CM<i>Domobot (X)</i></div>
+<div class="it">V2 Studio CM<i>V2 Studio + Newflux (X, Instagram)</i></div>
+</div>
+
+<div class="col" style="left:430px"><h2>Créatifs</h2><div class="d">Reçoivent les commandes des CM</div>
+<div class="it big" style="margin-bottom:12px">picasso<i>images, visuels, mèmes</i></div>
+<div class="it big" style="margin-bottom:12px">tarantino<i>vidéos</i></div>
+<div class="it big" style="margin-bottom:12px">pomme<i>code + inventaire des projets (outils, repos)</i></div>
+<div class="d" style="margin-top:20px">Les visuels sont rangés dans le repo uxfi/social-visuals.</div>
+</div>
+
+<div class="col" style="left:830px"><h2>Marchés</h2><div class="d">Une chaîne qui se suit chaque matin</div>
+<div class="it big" style="margin-bottom:8px">Veille News<i>news datées + interviews (crypto, macro) · prêt avant 7h45</i></div>
+<div class="it big" style="margin-bottom:8px">Data Marchés<i>prix, funding, OI, on-chain · prêt avant 7h45</i></div>
+<div style="height:50px;text-align:center;font-size:34px;line-height:50px;color:#b6ff3c;font-weight:900;letter-spacing:90px;padding-left:90px">↓↓</div>
+<div class="it big" style="background:#1f2b18;border:2px solid #b6ff3c">Brief Marchés<i>synthèse + prédiction avec ta méthode · brief à Hugo à 8h, récap le dimanche</i></div><div style="margin-top:10px;text-align:center;color:#b6ff3c;font-weight:900;font-size:17px">→ brief court envoyé à Hugo</div>
+</div>
+
+<div class="col" style="left:1230px"><h2>Autres bots</h2><div class="d">Chacun sur un rôle à part</div>
+<div class="it big" style="margin-bottom:12px">Bob<i>coéquipier avec son propre ordi, fait du vrai travail à la demande</i></div>
+<div class="it big" style="margin-bottom:12px">OneAsset<i>ton job de PM chez OneAsset (récaps, suivi)</i></div>
+<div class="it big" style="margin-bottom:12px">jobless<i>recherche d'emploi et suivi des candidatures</i></div>
+</div>
+
+<div class="band" style="left:30px"><h3>Un seul ordi partagé</h3><ul><li>Fichiers communs : <b>/workspace</b> (plans, notes, veille)</li><li>Un navigateur partagé avec le sélecteur de comptes X</li><li>Chaque bot vérifie le compte actif avant d'agir</li></ul></div>
+<div class="band" style="left:342px"><h3>Skills partagés</h3><ul><li>Le savoir-faire <b>générique</b> : style, anti-slop, gestion de communauté, stratégie, vidéo, Buffer</li><li>Écrits une fois, lus par tous les bots</li></ul></div>
+<div class="band" style="left:654px"><h3>Mémoire par bot</h3><ul><li>Les règles <b>propres à une marque</b> : ton, sujets interdits, plafonds de posts</li><li>Quand Hugo donne une règle, elle va en skill si c'est générique, en mémoire sinon</li></ul></div>
+<div class="band" style="left:966px"><h3>Routines</h3><ul><li>Des tâches qui tournent seules, à heure fixe ou sur événement</li><li>Ex. <b>Chilka CM</b> : engagement 9h, 12h, 15h, 18h, 21h · post de 18h · analyse de style à 1h30 · lot d'idées chaque nuit</li><li>Mini Boss : ronde des bots</li></ul></div>
+<div class="band" style="left:1278px;width:292px"><h3>Publication</h3><ul><li>Buffer + connecteurs X (lecture et brouillons)</li><li>Chilka CM publie seul sur @Chilka_ et LinkedIn</li><li>Les autres CM : leurs règles propres</li></ul></div>
+
+<svg class="abs" style="left:0;top:0" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b6ff3c"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7fd0ff"/></marker>
+<marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffd233"/></marker>
+</defs>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- Hugo -> Mini Boss -->
+<path d="M800 94V148" stroke="#b6ff3c" marker-end="url(#g)"/>
+<!-- Mini Boss -> columns -->
+<path d="M600 246V272H200V298" stroke="#b6ff3c" marker-end="url(#g)"/>
+<path d="M700 246V285H600V298" stroke="#b6ff3c" marker-end="url(#g)"/>
+<path d="M900 246V285H1000V298" stroke="#b6ff3c" marker-end="url(#g)"/>
+<path d="M1000 246V272H1400V298" stroke="#b6ff3c" marker-end="url(#g)"/>
+<!-- Hugo direct dashed -->
+<path d="M640 59H470V200H14V500H28" stroke="#7fd0ff" stroke-dasharray="9 8" marker-end="url(#b)"/>
+<path d="M960 59H1030V120H1590V500H1572" stroke="#7fd0ff" stroke-dasharray="9 8" marker-end="url(#b)"/>
+<!-- CM -> creatifs -->
+<path d="M372 440H426" stroke="#ffd233" marker-end="url(#y)"/>
+<!-- markets chain -->
+
+</g>
+</svg>
+<div class="lbl" style="left:372px;top:410px;font-size:12px;padding:0 4px;background:transparent;color:#ffd233">visuels</div>
+</body></html>
